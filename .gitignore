@@ -1,0 +1,71 @@
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+dist/
+build/
+
+# ----------------------
+# Virtual environments
+# ----------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env
+.env.*
+
+# ----------------------
+# Python version managers
+# ----------------------
+.python-version
+
+# ----------------------
+# UV package manager
+# ----------------------
+uv.lock
+
+# ----------------------
+# VS Code
+# ----------------------
+.vscode/
+.history/
+
+# ----------------------
+# OS files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# Logs
+# ----------------------
+*.log
+
+# ----------------------
+# Streamlit cache
+# ----------------------
+.streamlit/
+
+# ----------------------
+# LangChain / Vector DB
+# ----------------------
+*.faiss
+*.pkl
+vectorstore/
+chroma_db/
+
+# ----------------------
+# HuggingFace cache
+# ----------------------
+.cache/
+huggingface/
